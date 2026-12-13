@@ -9,6 +9,9 @@
     "skipLibCheck": true,
     "verbatimModuleSyntax": true,
     "allowImportingTsExtensions": true,
+    "paths": {
+      "@juicesharp/rpiv-ask-user-question": ["./types/rpiv-ask-user-question.d.ts"]
+    },
     "types": ["node"]
   },
   "include": ["extensions/**/*.ts", "test/**/*.ts", "types/**/*.d.ts"]
